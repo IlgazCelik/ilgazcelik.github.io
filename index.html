@@ -10,7 +10,7 @@
 <meta property="og:title" content="Faruk Ilgaz Celik | AI & Computer Vision Researcher">
 <meta property="og:description" content="Undergraduate researcher at UCF working on self-supervised learning and computer vision.">
 <meta property="og:url" content="https://ilgazcelik.github.io/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📍</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%231f3a5f'/><text x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='white'>FC</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cantarell:wght@400;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
@@ -18,22 +18,22 @@
 <style>
 :root {
   color-scheme: light;
-  --bg: #f4f7fa; --surface: #ffffff; --ink: #0f1d2e; --muted: #50606f; --line: #d5dee7;
-  --accent: #0a6c9e; --accent-ink: #ffffff; --c2: #d9482b; --c3: #c48a0a;
+  --bg: #ffffff; --surface: #f6f7f9; --ink: #1b1f27; --muted: #555d6b; --line: #d9dde3;
+  --accent: #1f3a5f; --accent-ink: #ffffff;
   --head: "Cantarell", system-ui, -apple-system, "Segoe UI", sans-serif;
   --body: "Literata", Georgia, "Times New Roman", serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --bg: #0c1521; --surface: #132033; --ink: #e8eef5; --muted: #9fb0c1; --line: #25364b;
-    --accent: #5cc2f0; --accent-ink: #06202f; --c2: #ff7a5c; --c3: #f0be4a;
+    --bg: #11151c; --surface: #181e27; --ink: #e6e9ee; --muted: #a3acb9; --line: #2b3340;
+    --accent: #9db8de; --accent-ink: #11151c;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0c1521; --surface: #132033; --ink: #e8eef5; --muted: #9fb0c1; --line: #25364b;
-  --accent: #5cc2f0; --accent-ink: #06202f; --c2: #ff7a5c; --c3: #f0be4a;
+  --bg: #11151c; --surface: #181e27; --ink: #e6e9ee; --muted: #a3acb9; --line: #2b3340;
+  --accent: #9db8de; --accent-ink: #11151c;
 }
 
 * { box-sizing: border-box; }
@@ -53,10 +53,10 @@ a:hover { text-decoration-thickness: 2px; }
 .top nav { flex: 1; overflow-x: auto; scrollbar-width: none; }
 .top nav::-webkit-scrollbar { display: none; }
 .top ul { list-style: none; display: flex; gap: 0.25rem; margin: 0; padding: 0; justify-content: flex-end; }
-.top nav a { display: block; padding: 0.3rem 0.7rem; border-radius: 999px; font: 600 0.9rem var(--head); color: var(--muted); text-decoration: none; white-space: nowrap; }
+.top nav a { display: block; padding: 0.3rem 0.7rem; font: 700 0.9rem var(--head); color: var(--muted); text-decoration: none; white-space: nowrap; }
 .top nav a:hover { color: var(--ink); }
-.top nav a[aria-current="true"] { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
-#theme-toggle { flex-shrink: 0; width: 2.25rem; height: 2.25rem; display: grid; place-items: center; background: none; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); cursor: pointer; }
+.top nav a[aria-current="true"] { color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
+#theme-toggle { flex-shrink: 0; width: 2.25rem; height: 2.25rem; display: grid; place-items: center; background: none; border: 1px solid var(--line); border-radius: 4px; color: var(--ink); cursor: pointer; }
 #theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
 
 /* Layout */
@@ -72,9 +72,9 @@ h3 { font: 600 1rem/1.4 var(--head); margin: 1.5rem 0 0.4rem; }
 .hero h1 { margin: 0; font: 800 clamp(2.6rem, 7vw, 4.4rem)/1 var(--head); letter-spacing: -0.02em; }
 .role { margin: 0.9rem 0 1.2rem; font: 600 1.1rem var(--head); color: var(--accent); }
 .hero p { margin: 0 0 1rem; max-width: 38rem; }
-.photo { width: 11rem; height: 11rem; border-radius: 50%; object-fit: cover; background: var(--surface); outline: 3px solid var(--accent); outline-offset: 5px; }
+.photo { width: 11rem; height: 13rem; border-radius: 4px; object-fit: cover; object-position: center top; background: var(--surface); border: 1px solid var(--line); }
 .links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
-.links a { padding: 0.45rem 1rem; border: 1px solid var(--line); border-radius: 999px; font: 600 0.9rem var(--head); color: var(--ink); text-decoration: none; background: var(--surface); }
+.links a { padding: 0.4rem 0.9rem; border: 1px solid var(--line); border-radius: 4px; font: 700 0.9rem var(--head); color: var(--ink); text-decoration: none; background: var(--surface); }
 .links a:hover { border-color: var(--accent); color: var(--accent); }
 .links a.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .links a.primary:hover { filter: brightness(1.08); color: var(--accent-ink); }
@@ -91,29 +91,29 @@ h3 { font: 600 1rem/1.4 var(--head); margin: 1.5rem 0 0.4rem; }
 .plain li { margin-bottom: 0.4rem; }
 
 /* Publications */
-.pub { padding: 1.25rem 1.4rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.pub { padding: 1.25rem 1.4rem; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
 .pub .title { font: 600 1.1rem/1.4 var(--head); margin-bottom: 0.4rem; }
 .pub .title a { color: var(--ink); text-decoration: none; }
 .pub .title a:hover { color: var(--accent); }
 .authors { color: var(--muted); font-size: 0.95rem; }
 .authors .me { color: var(--ink); font-weight: 600; }
 .venue { font-style: italic; font-size: 0.95rem; margin: 0.4rem 0 0.9rem; }
-.pub-link { display: inline-block; padding: 0.2rem 0.8rem; border: 1px solid var(--line); border-radius: 6px; font: 600 0.85rem var(--head); text-decoration: none; }
+.pub-link { display: inline-block; padding: 0.2rem 0.8rem; border: 1px solid var(--line); border-radius: 4px; font: 700 0.85rem var(--head); text-decoration: none; }
 .pub-link:hover { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
 
 /* Skills */
 dl { margin: 0; }
 dt { font: 600 1rem var(--head); margin-top: 1rem; }
 dt:first-child { margin-top: 0; }
-dd { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.tag { padding: 0.2rem 0.8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font: 600 0.85rem var(--head); }
+dd { margin: 0.25rem 0 0; }
+
 
 .footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); font-size: 0.9rem; }
 
 @media (max-width: 760px) {
   section { grid-template-columns: 1fr; padding: 2.25rem 0; }
   .hero { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.5rem; }
-  .photo { grid-row: 1; width: 8.5rem; height: 8.5rem; }
+  .photo { grid-row: 1; width: 8.5rem; height: 10rem; }
   .top .inner { flex-wrap: wrap; row-gap: 0.25rem; }
   .top nav { order: 3; flex-basis: 100%; }
   .top ul { justify-content: flex-start; }
@@ -170,8 +170,8 @@ dd { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
   <section class="hero" id="about">
     <div>
       <h1>Faruk Ilgaz Celik</h1>
-      <p class="role">Undergraduate researcher at the University of Central Florida</p>
-      <p>I study Computer Science at UCF and do research advised by <a href="https://www.crcv.ucf.edu/chenchen/">Dr. Chen</a>. I work primarily on <strong>self-supervised learning (SSL)</strong>, with a background in <strong>deep learning</strong>, <strong>computer vision</strong> and <strong>visual place recognition (VPR)</strong>. I build models that learn task-specific semantics efficiently and accurately.</p>
+      <p class="role">Undergraduate Researcher, University of Central Florida</p>
+      <p>I am an undergraduate researcher in Computer Science at the University of Central Florida, advised by <a href="https://www.crcv.ucf.edu/chenchen/">Dr. Chen</a>. My research focuses primarily on <strong>self-supervised learning (SSL)</strong>, with a background in <strong>deep learning</strong>, <strong>computer vision</strong>, and <strong>visual place recognition (VPR)</strong>. I develop models that learn task-specific semantics efficiently and accurately.</p>
       <div class="links">
         <a class="primary" href="mailto:celikfaruk@ucf.edu">Email</a>
         <a href="https://scholar.google.com/citations?user=p1ddzu8AAAAJ&hl=en&oi=sra" target="_blank" rel="noopener">Google Scholar</a>
@@ -179,7 +179,7 @@ dd { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
         <a href="https://www.linkedin.com/in/faruk-celik-197823221" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
-    <img class="photo" src="71097904.jpg" alt="Portrait of Faruk Ilgaz Celik" width="176" height="176" onerror="this.hidden=true">
+    <img class="photo" src="71097904.jpg" alt="Portrait of Faruk Ilgaz Celik" width="176" height="208" onerror="this.hidden=true">
   </section>
 
   <section id="research">
@@ -191,9 +191,9 @@ dd { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
       </div>
       <div class="entry-org">University of Central Florida</div>
       <ul>
-        <li>Lead a team of three on deep learning for <strong>visual place recognition (VPR)</strong>.</li>
-        <li>Developed <strong>PDAL</strong>, a geometry-preserving loss function that beats the standard triplet loss by 10× in spatial accuracy. Published at <strong>IGARSS 2026</strong>.</li>
-        <li>Built <strong>CRAM</strong>, an efficient VPR framework that matches state-of-the-art accuracy on bird’s-eye-view (BEV) datasets with 45× fewer parameters and 64× smaller embeddings than 1B-parameter models.</li>
+        <li>Lead a research team of three on deep learning for <strong>visual place recognition (VPR)</strong>.</li>
+        <li>Developed <strong>PDAL</strong>, a geometry-preserving loss function that reduces spatial error, measured in meters, by approximately 10× compared with traditional triplet loss. Published at <strong>IGARSS 2026</strong>.</li>
+        <li>Engineered <strong>CRAM</strong>, an efficient VPR framework that matches state-of-the-art accuracy on bird’s-eye-view (BEV) datasets while reducing parameters by 45× and embedding size by 64× relative to 1B-parameter models.</li>
         <li>Peer reviewer for <strong>IEEE IROS</strong> and <strong>IEEE RA-L</strong>.</li>
       </ul>
     </div>
@@ -204,7 +204,7 @@ dd { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
     <div class="content">
       <article class="pub">
         <div class="title"><a href="https://ieeexplore.ieee.org/document/11730876" target="_blank" rel="noopener">PDAL: A Geometry-Preserving Loss for CNN-Based Location Recognition</a></div>
-        <div class="authors"><span class="me">F. I. Celik</span>, A. Korkmaz, M. Ozdag</div>
+        <div class="authors"><span class="me">F. I. Celik</span>, A. Korkmaz, and M. Ozdag</div>
         <div class="venue">IGARSS 2026, IEEE International Geoscience and Remote Sensing Symposium, Washington, DC, pp. 978–982</div>
         <a class="pub-link" href="https://ieeexplore.ieee.org/document/11730876" target="_blank" rel="noopener">IEEE Xplore</a>
       </article>
@@ -212,23 +212,23 @@ dd { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
   </section>
 
   <section id="projects">
-    <h2>Projects &amp; leadership</h2>
+    <h2>Projects and Leadership</h2>
     <div class="content">
       <div class="entry-head">
-        <span class="entry-title">Founder and lead</span>
+        <span class="entry-title">Founder and Lead</span>
         <span class="entry-date">2025 – 2026</span>
       </div>
       <div class="entry-org">AI@UCF Location Recognition</div>
-      <p style="margin:0">Founded and directed a PyTorch-based group working on campus-wide location recognition and representation learning.</p>
+      <p style="margin:0">Founded and directed a PyTorch-based collaborative initiative for campus-wide location recognition and representation learning.</p>
     </div>
   </section>
 
   <section id="awards">
-    <h2>Awards &amp; honors</h2>
+    <h2>Awards and Honors</h2>
     <div class="content">
       <ul>
-        <li><strong>1st place</strong>, International High School Capture The Flag Competition (AI &amp; Data Science), UC Santa Barbara, 2023</li>
-        <li><strong>3rd place</strong>, Teknofest A.I. for Health (Technical Lead), 2022</li>
+        <li><strong>First Place</strong>, International High School Capture The Flag Competition (AI and Data Science), UC Santa Barbara, 2023</li>
+        <li><strong>Third Place</strong>, Teknofest A.I. for Health (Technical Lead), 2022</li>
       </ul>
     </div>
   </section>
@@ -251,13 +251,13 @@ dd { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
   </section>
 
   <section id="skills">
-    <h2>Technical skills</h2>
+    <h2>Technical Skills</h2>
     <div class="content">
       <dl>
         <dt>Languages</dt>
-        <dd><span class="tag">Python</span><span class="tag">C++</span><span class="tag">C</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">PHP</span></dd>
+        <dd>Python, C++, C, Java, JavaScript, PHP</dd>
         <dt>Libraries and tools</dt>
-        <dd><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span><span class="tag">ONNX</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span></dd>
+        <dd>PyTorch, TensorFlow, OpenCV, ONNX, NumPy, Pandas, Matplotlib</dd>
       </dl>
     </div>
   </section>
